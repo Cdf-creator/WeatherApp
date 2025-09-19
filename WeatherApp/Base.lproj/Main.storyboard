@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="JJR-he-xSe">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Home View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="HomeViewController" customModule="WeatherApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cCu-8s-OHP">
+                                <rect key="frame" x="16" y="522" width="361" height="26.333333333333371"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="22"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter City Name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="BQT-m4-4Rk">
+                                <rect key="frame" x="74" y="257" width="245" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bbL-hv-6gi">
+                                <rect key="frame" x="38" y="409" width="78" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Search">
+                                    <backgroundConfiguration key="background" cornerRadius="12">
+                                        <color key="backgroundColor" systemColor="secondarySystemBackgroundColor"/>
+                                    </backgroundConfiguration>
+                                    <color key="baseForegroundColor" systemColor="labelColor"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="searchTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="eeT-9t-g6c"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Your Cool Weather App!" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KkR-Ev-geT">
+                                <rect key="frame" x="38" y="115" width="317" height="36"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="30"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="CYu-qB-xMH">
+                                <rect key="frame" x="220" y="409" width="135" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Save Favourite">
+                                    <backgroundConfiguration key="background"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="saveFavouriteTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Ina-Kb-N0T"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemIndigoColor"/>
+                        <constraints>
+                            <constraint firstItem="KkR-Ev-geT" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="38" id="18X-uq-Fso"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="BQT-m4-4Rk" secondAttribute="trailing" constant="74" id="3Sr-00-d6c"/>
+                            <constraint firstItem="bbL-hv-6gi" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="38" id="8IS-I7-fxh"/>
+                            <constraint firstItem="cCu-8s-OHP" firstAttribute="top" secondItem="BQT-m4-4Rk" secondAttribute="bottom" constant="231" id="B8n-Ir-q3v"/>
+                            <constraint firstItem="CYu-qB-xMH" firstAttribute="top" secondItem="BQT-m4-4Rk" secondAttribute="bottom" constant="118" id="C5a-Dq-4jI"/>
+                            <constraint firstItem="KkR-Ev-geT" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="12" id="EcJ-3E-NdA"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="cCu-8s-OHP" secondAttribute="trailing" constant="16" id="Haw-FV-9yf"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="KkR-Ev-geT" secondAttribute="trailing" constant="38" id="SK3-tV-Keq"/>
+                            <constraint firstItem="BQT-m4-4Rk" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="74" id="XnM-Vh-SPc"/>
+                            <constraint firstItem="cCu-8s-OHP" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="e9P-zC-d1T"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="CYu-qB-xMH" secondAttribute="trailing" constant="38" id="j1h-Xa-4GJ"/>
+                            <constraint firstItem="BQT-m4-4Rk" firstAttribute="top" secondItem="KkR-Ev-geT" secondAttribute="bottom" constant="106" id="mSl-cS-5gu"/>
+                            <constraint firstItem="bbL-hv-6gi" firstAttribute="top" secondItem="BQT-m4-4Rk" secondAttribute="bottom" constant="118" id="qTS-bt-LYV"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="cmm-tv-eP2"/>
+                    <connections>
+                        <outlet property="cityTextField" destination="BQT-m4-4Rk" id="OOH-yd-hwF"/>
+                        <outlet property="favouriteLabel" destination="cCu-8s-OHP" id="kB6-yf-8QV"/>
+                        <outlet property="saveFavouriteButton" destination="CYu-qB-xMH" id="YEw-Q1-Rbk"/>
+                        <segue destination="QZ6-64-9FR" kind="show" identifier="showWeatherDetail" id="TFd-Sq-qMZ"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1040.4580152671756" y="3.5211267605633805"/>
+        </scene>
+        <!--Weather Detail screen-->
+        <scene sceneID="yKc-ku-x1T">
+            <objects>
+                <viewController id="QZ6-64-9FR" customClass="WeatherDetailViewController" customModule="WeatherApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="i4X-Ci-hVm">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lrY-9J-wdE">
+                                <rect key="frame" x="16" y="207" width="361" height="20.333333333333343"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HGR-25-2l1">
+                                <rect key="frame" x="16" y="235.33333333333334" width="361" height="21.000000000000028"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" hidesWhenStopped="YES" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="ZAQ-EF-mih">
+                                <rect key="frame" x="186" y="416" width="20" height="20"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </activityIndicatorView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="DQg-q2-M7S"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="DQg-q2-M7S" firstAttribute="trailing" secondItem="lrY-9J-wdE" secondAttribute="trailing" constant="16" id="4h6-Oi-Rok"/>
+                            <constraint firstItem="lrY-9J-wdE" firstAttribute="leading" secondItem="DQg-q2-M7S" secondAttribute="leading" constant="16" id="GNk-Lq-ToQ"/>
+                            <constraint firstItem="lrY-9J-wdE" firstAttribute="leading" secondItem="DQg-q2-M7S" secondAttribute="leading" constant="16" id="HRh-nl-PzZ"/>
+                            <constraint firstItem="lrY-9J-wdE" firstAttribute="top" secondItem="DQg-q2-M7S" secondAttribute="top" constant="104" id="Hch-i2-DUJ"/>
+                            <constraint firstItem="DQg-q2-M7S" firstAttribute="trailing" secondItem="lrY-9J-wdE" secondAttribute="trailing" constant="16" id="Iv3-ol-XBv"/>
+                            <constraint firstItem="HGR-25-2l1" firstAttribute="leading" secondItem="DQg-q2-M7S" secondAttribute="leading" constant="16" id="JrS-pf-LFU"/>
+                            <constraint firstItem="lrY-9J-wdE" firstAttribute="top" secondItem="DQg-q2-M7S" secondAttribute="top" constant="104" id="OEA-JL-WQm"/>
+                            <constraint firstItem="lrY-9J-wdE" firstAttribute="top" secondItem="DQg-q2-M7S" secondAttribute="top" constant="104" id="QHr-2R-uGr"/>
+                            <constraint firstItem="DQg-q2-M7S" firstAttribute="trailing" secondItem="lrY-9J-wdE" secondAttribute="trailing" constant="16" id="WYd-Gd-Prh"/>
+                            <constraint firstItem="lrY-9J-wdE" firstAttribute="leading" secondItem="DQg-q2-M7S" secondAttribute="leading" constant="16" id="hk9-VH-GQP"/>
+                            <constraint firstItem="lrY-9J-wdE" firstAttribute="leading" secondItem="DQg-q2-M7S" secondAttribute="leading" constant="16" id="jgb-va-reI"/>
+                            <constraint firstItem="DQg-q2-M7S" firstAttribute="trailing" secondItem="HGR-25-2l1" secondAttribute="trailing" constant="16" id="kcm-Wd-hsX"/>
+                            <constraint firstItem="HGR-25-2l1" firstAttribute="top" secondItem="lrY-9J-wdE" secondAttribute="bottom" constant="8" id="weG-7c-4PV"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Weather Detail screen" id="XD3-37-a8Y"/>
+                    <connections>
+                        <outlet property="activityIndicator" destination="ZAQ-EF-mih" id="9FI-Xy-Yzi"/>
+                        <outlet property="descriptionLabel" destination="lrY-9J-wdE" id="wXg-R2-agQ"/>
+                        <outlet property="temperatureLabel" destination="HGR-25-2l1" id="kqt-Dk-Iwg"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="lBz-mu-d4p" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1846.564885496183" y="-4.2253521126760569"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="CGg-La-UxO">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="JJR-he-xSe" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="EJy-vz-4cM">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="bLn-oV-RSC"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gyJ-BL-sji" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="113.74045801526717" y="3.5211267605633805"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="secondarySystemBackgroundColor">
+            <color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemIndigoColor">
+            <color red="0.34509803919999998" green="0.33725490200000002" blue="0.83921568629999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
